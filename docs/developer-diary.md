@@ -133,3 +133,9 @@ Validation: `python3 -m pip install -r requirements-build.txt`; `python3 -m unit
 ## 2026-11-22 — v0.1.14 product sync, public-content denylist, release attestation
 
 Cut v0.1.14 for **finance.review** responseVersion 2, archived **projects.list**, anti-phishing guidance, and prose money formatting. Removed private Excel repository names from packaged setup text and the diary; **TakeAgent for Excel** is described only as a takeagent.ai package download. Added `scripts/content_policy.py` with regression tests for private repo names, internal terms, disallowed emails and links to the private host repository across tracked text. Release CI attests `dist/takeagent-skill.zip` with GitHub build provenance. Added acceptance cases 57–59.
+
+## 2026-12-17 — Default to Free assistance and follow verified TakeAgent access
+
+Start with local help, check an authorized connection automatically and use its current plan and permissions. Distinguish Agent EP, web EP, terms blocks and Free website chat. Updated the landing page, setup, acceptance cases and financial interpretation for partial plans, loan proceeds and dated shortfalls. Fixed Windows release test fixtures that used a system code page for UTF-8 content.
+
+Local validation passed 34 tests with three platform skips, version and public-content checks, skill validation and the four-file archive build. Live account access and a fictional read-only partial plan returned the expected capabilities and deficit. Cross-client behavior, release publication and installation remain unverified at commit time.

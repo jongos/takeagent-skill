@@ -165,7 +165,7 @@ class ReleaseTests(unittest.TestCase):
             + self.base
             + "tag/v0.1.2)"
         )
-        (self.root / "README.md").write_text(readme)
+        (self.root / "README.md").write_text(readme, encoding="utf-8")
         landing = (
             "TAKEAGENT SKILL · v0.1.2 "
             + sync.LATEST_DOWNLOAD
@@ -181,11 +181,11 @@ class ReleaseTests(unittest.TestCase):
             sync.synchronize(self.root, check=True)
         self.assertEqual(sync.synchronize(self.root), "v0.1.3")
         self.assertEqual(sync.synchronize(self.root, check=True), "v0.1.3")
-        readme = (self.root / "README.md").read_text()
+        readme = (self.root / "README.md").read_text(encoding="utf-8")
         self.assertIn(sync.LATEST_DOWNLOAD, readme)
         self.assertIn(sync.LATEST_RELEASE, readme)
         self.assertNotIn("/v0.1.3/", readme)
-        self.assertIn("TAKEAGENT SKILL · v0.1.3", (self.root / "docs/index.html").read_text())
+        self.assertIn("TAKEAGENT SKILL · v0.1.3", (self.root / "docs/index.html").read_text(encoding="utf-8"))
 
     def test_readme_versioned_release_urls_fail_check(self):
         readme = (
@@ -194,7 +194,7 @@ class ReleaseTests(unittest.TestCase):
             + self.base
             + "tag/v0.1.3)"
         )
-        (self.root / "README.md").write_text(readme)
+        (self.root / "README.md").write_text(readme, encoding="utf-8")
         landing = (
             "TAKEAGENT SKILL · v0.1.3 "
             + sync.LATEST_DOWNLOAD
@@ -220,7 +220,7 @@ class ReleaseTests(unittest.TestCase):
             + sync.LATEST_RELEASE
             + ")"
         )
-        (self.root / "README.md").write_text(readme)
+        (self.root / "README.md").write_text(readme, encoding="utf-8")
         with self.assertRaisesRegex(ValueError, "latest-release download URL"):
             sync.synchronize(self.root, check=True)
 
@@ -237,12 +237,12 @@ class ReleaseTests(unittest.TestCase):
     def test_apply_release_skips_older_or_equal_tags(self):
         (self.root / "VERSION").write_text("0.1.13\n")
         self.assertIsNone(sync.apply_release_version("v0.1.8", root=self.root))
-        self.assertEqual((self.root / "VERSION").read_text(), "0.1.13\n")
+        self.assertEqual((self.root / "VERSION").read_text(encoding="utf-8"), "0.1.13\n")
 
     def test_apply_release_skips_malformed_tag(self):
         (self.root / "VERSION").write_text("0.1.13\n")
         self.assertIsNone(sync.apply_release_version("vnot-semver", root=self.root))
-        self.assertEqual((self.root / "VERSION").read_text(), "0.1.13\n")
+        self.assertEqual((self.root / "VERSION").read_text(encoding="utf-8"), "0.1.13\n")
 
     def test_apply_release_updates_on_newer_tag(self):
         (self.root / "VERSION").write_text("0.1.12\n")
@@ -252,7 +252,7 @@ class ReleaseTests(unittest.TestCase):
             + sync.LATEST_RELEASE
             + ")"
         )
-        (self.root / "README.md").write_text(readme)
+        (self.root / "README.md").write_text(readme, encoding="utf-8")
         landing = (
             "TAKEAGENT SKILL · v0.1.12 "
             + sync.LATEST_DOWNLOAD
@@ -263,8 +263,8 @@ class ReleaseTests(unittest.TestCase):
         )
         (self.root / "docs/index.html").write_text(landing, encoding="utf-8")
         self.assertEqual(sync.apply_release_version("v0.1.13", root=self.root), "0.1.13")
-        self.assertEqual((self.root / "VERSION").read_text(), "0.1.13\n")
-        self.assertIn("TAKEAGENT SKILL · v0.1.13", (self.root / "docs/index.html").read_text())
+        self.assertEqual((self.root / "VERSION").read_text(encoding="utf-8"), "0.1.13\n")
+        self.assertIn("TAKEAGENT SKILL · v0.1.13", (self.root / "docs/index.html").read_text(encoding="utf-8"))
 
     def assets(self):
         import hashlib

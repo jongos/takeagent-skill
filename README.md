@@ -2,9 +2,9 @@
 
 A portable instruction package for using [TakeAgent](https://takeagent.ai) from an AI assistant. This standalone repository contains the public skill, installation guides and landing page.
 
-**Access follows the user's TakeAgent account.** No account means free educational guidance in the host assistant. Connected tools require the user's own OAuth connection and an eligible TakeAgent tier. Installing the skill never upgrades an account.
+**Access follows the user's TakeAgent account.** The skill starts in Free mode with local guidance and workbook help. It automatically checks an authorized connection and follows the verified plan and permissions. No tier selection is needed. Connected tools require the user's own OAuth connection and an eligible TakeAgent tier. Installing the skill never upgrades an account.
 
-The skill checks the connected account and reminds signed-out users to log in, once per session. It never assumes a disconnected user is Free. For a verified Free/plan-restricted user who requests connected features, it suggests an eligible tier once per session—**EP** for connected agent tools; **EP, Plus, or Pro** for the project dashboard and export report (not on Free or any Agent plan); **Plus or Pro** for recoupment lifecycle scenarios on the dashboard.
+The skill checks the connected account and reminds signed-out users to log in, once per session. It never assumes a disconnected user is Free. For a verified Free/plan-restricted user who requests connected features, it suggests an eligible tier once per session—**Agent EP** for agent-only tools; **EP, Plus, or Pro** for the project dashboard and export report (not on Free or any Agent plan); **Plus or Pro** for recoupment lifecycle scenarios on the dashboard.
 
 ## Install
 
@@ -28,7 +28,7 @@ Film-finance education, account checks, project discovery, budget/funding review
 
 ## Current limitations
 
-- Anonymous TakeAgent API/MCP access is not implemented by this package. Free educational mode is host assistance; the service's Free lookup currently requires website sign-in.
+- Anonymous TakeAgent API/MCP access is not implemented by this package. Free educational mode is host assistance; signed-in Free users can ask basic questions in the web Assistant with one confirmed budget attachment per question.
 - The service currently rejects Free MCP use. Paid rights, quotas and ownership are enforced server-side, not by this text.
 - Named draft saves are scoped proposals, not working-project edits. Hosted reasoning and other unavailable operations use website handoffs.
 - Billing/enrollment availability must be checked in TakeAgent. Choosing EP is not proof of activated access.
