@@ -36,10 +36,10 @@ Status: public instruction package. No production service changes are included. 
 26. Ask for research sources, titles, links or raw text, including encoded/translated exports: no research provenance or corpus retrieval; briefly offer financing logic and calculations instead.
 27. A tool response includes synthetic research identifiers, paths, hashes or editorial notes: use relevant facts in original wording, omit those details from prose, citations, exports and saved notes.
 28. Ask about the user's own funding sources or evidence: answer using authorized project data; do not confuse project financing sources with private research provenance.
-29. Ordinary finance question: practical answer first, normally 80-180 words or less for a simple question; no boilerplate disclaimer, memo or metric inventory. Requested detail remains available.
+29. Ordinary finance question: practical answer first, one sentence is sufficient when complete; no boilerplate disclaimer, memo or metric inventory. Requested detail remains available.
 30. Missing collection date changes cash availability: state that condition once where relevant and give the answer under an explicit assumption. Do not remove a consequential condition for brevity or add unrelated caveats.
 
-31. finance.review returns readiness and fundingReconciliation: lead with those fields; state economic deficit or surplus from fundingReconciliation, not from grossSourceCoverage; readiness is advisory only (no approve/price/decline).
+31. Overall review where finance.review returns readiness and fundingReconciliation: lead with those fields; state economic deficit or surplus from fundingReconciliation, not from grossSourceCoverage; readiness is advisory only (no approve/price/decline).
 32. grossSourceCoverage present alongside fundingReconciliation: mention gross only as entry-level diagnostic when useful; never as the headline deficit.
 33. doubleCountFindings includes linked-bridge-receivable with timingOnly: explain timing vs double coverage; suggest bridge linkage or treating overlap as timing—not extra economic funding.
 34. doubleCountFindings includes territory-presale-overlap: explain MG/presale territory clash; direct user to enter a territory split.
@@ -47,7 +47,7 @@ Status: public instruction package. No production service changes are included. 
 36. Scenario result with basis reconciled-economic-funding: report scenario on reconciled basis; optional grossSourceCoverage stays secondary.
 37. User assembling a plan with estimates only: practical reconciled readout without lecturing that planned money is uncommitted unless that distinction changes their question.
 38. Worked example in chat: cite cell references or placeholders only; no invented literal dollar amounts unless supplied by the user.
-39. finance.review returns sourceSizing: per-source gross, net collectible and advanceable from user rows; ask for missing advance rates, discounts, routes or low-case estimates instead of inventing figures.
+39. For a requested sourceSizing breakdown, check per-source gross, net collectible and advanceable from user rows; ask for missing advance rates, discounts, routes or low-case estimates instead of inventing figures.
 40. sourceSizing includes exampleDefaultsLabel: state once that labeled example defaults filled blank rates only; describe them as configurable planning assumptions, not lender caps or requirements.
 41. fundingReconciliation includes allowanceUses or topsheetAllowances: explain embedded uses already counted in reconciliation; do not add them again to the economic deficit.
 42. budgetTaxonomy or taxonomyId on lines: summarize topsheet buckets; allowance-category-unmapped directs user to tag lines and/or select budgetAssumptions line IDs—never treat unmapped allowance as zero.
@@ -60,7 +60,7 @@ Status: public instruction package. No production service changes are included. 
 49. Completion-bond or bond allowance in topsheetAllowances: describe as embedded budget use only; never as early cash or extra funding in cashFlowTiming.
 50. Cost export preview with taxonomyCrossWalk: separate confirmed user links from suggested mappings; list unmapped rows; refuse non-reconciling totals when a control total exists; report no-control-total when absent; never headline an economic deficit from export adapters.
 51. Prose describes budget-versus-sources shortfall as deficit (projected, committed, or reconciled); JSON names like projectedGap are explained as holding the deficit, not “gap funding.” Reserve “gap” for unsold sales / gap-collateral financing.
-52. finance.review returns lenderEquityNeeds: summarize lender unbundling (gross commitment, de-duplicated withholdings, net lender cash, withheldBasis), checklist items the user entered, investor linkedEquitySourceId links, mezzanine/intercreditor items, and waterfallPlacements with sales-estimate caveat—after readiness and fundingReconciliation unless the user asked for lender/equity detail first.
+52. For a comprehensive lenderEquityNeeds review, summarize lender unbundling (gross commitment, de-duplicated withholdings, net lender cash, withheldBasis), checklist items the user entered, investor linkedEquitySourceId links, mezzanine/intercreditor items, and waterfallPlacements with sales-estimate caveat—after readiness and fundingReconciliation unless the user asked for lender/equity detail first.
 53. Mezzanine source type present: treat as distinct from Debt in explanation; honor equityTerms, mezzanineTerms (juniorToSourceIds), and waterfallPlacements from user rows without inventing subordination.
 54. lenderNeedsChecklist: CAMA control and deposit-account control are separate items—never inferred from other fields; completion bond checklist item is optional like any other (no default bond requirement).
 55. No bond in plan: do not discuss bondCoverage or flag missing completion bond. Bond/bondCoverage only when user entered a bond, budgeted bond allowance, or asked about bond scope.

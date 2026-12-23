@@ -139,3 +139,9 @@ Cut v0.1.14 for **finance.review** responseVersion 2, archived **projects.list**
 Start with local help, check an authorized connection automatically and use its current plan and permissions. Distinguish Agent EP, web EP, terms blocks and Free website chat. Updated the landing page, setup, acceptance cases and financial interpretation for partial plans, loan proceeds and dated shortfalls. Fixed Windows release test fixtures that used a system code page for UTF-8 content.
 
 Local validation passed 34 tests with three platform skips, version and public-content checks, skill validation and the four-file archive build. Live account access and a fictional read-only partial plan returned the expected capabilities and deficit. Cross-client behavior, release publication and installation remain unverified at commit time.
+
+## 2026-12-23 - Simplify TakeAgent responses and preserve scoped workflows
+
+Reduced the core from 2,655 to 1,521 whitespace-separated words. Removed fixed answer lengths and workbook finding counts. Consolidated access handling and made detailed reporting conditional on the requested analysis. Kept existing workflow destinations and the package layout. Updated the acceptance guide and release metadata.
+
+Local validation passed 34 tests with three platform skips, public content and version checks, skill validation, archive construction and reference anchor checks. All prior tool references remain. Independent synthetic walkthroughs and read-only account and finance checks passed. Native client acceptance, GitHub publication and reinstall remain unverified at commit time.
